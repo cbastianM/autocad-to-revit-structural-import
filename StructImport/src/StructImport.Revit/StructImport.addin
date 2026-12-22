@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>Importar estructura desde JSON</Name>
+    <Assembly>C:\path\to\StructImport.Revit.dll</Assembly>
+    <AddInId>7C2F1B9E-3A4D-4E8B-9F21-5D6A0C8B1E47</AddInId>
+    <FullClassName>StructImport.RevitAddin.ImportCommand</FullClassName>
+    <Text>Importar estructura</Text>
+    <Description>Crea niveles, columnas, vigas y losas desde el JSON exportado de AutoCAD</Description>
+    <VendorId>STRUCTIMPORT</VendorId>
+    <VendorDescription>Import DWG - estructura</VendorDescription>
+  </AddIn>
+</RevitAddIns>

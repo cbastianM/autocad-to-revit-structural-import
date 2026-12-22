@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StructImport.Core/StructImport.Core.csproj" />
+    <Project Path="src/StructImport.AutoCad/StructImport.AutoCad.csproj" />
+    <Project Path="src/StructImport.Revit/StructImport.Revit.csproj" />
+  </Folder>
+</Solution>

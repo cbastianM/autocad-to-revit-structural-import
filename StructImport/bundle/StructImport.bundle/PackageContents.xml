@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0"
+                    ProductType="Application"
+                    AutodeskProduct="AutoCAD"
+                    Name="StructImport"
+                    Description="Exporta el dibujo estructural a JSON para el add-in de Revit"
+                    Author="Import DWG"
+                    AppVersion="1.0.0"
+                    ProductCode="{9A1D4E7B-2C8F-4E35-B6A0-7F3C5E2D1B84}"
+                    UpgradeCode="{3B9E6C1A-5D2F-4A7B-8E19-0C4F2D6A9B53}">
+  <CompanyDetails Name="Import DWG" Url="" Email="" />
+  <Components>
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD" SeriesMin="R25.0" SeriesMax="R30.0" />
+    <ComponentEntry AppName="StructImport"
+                    Version="1.0.0"
+                    ModuleName="./Contents/StructImport.AutoCad.dll"
+                    AppDescription="Pestana StructImport y comando EXPORTSTRUCT"
+                    LoadOnAutoCADStartup="True" />
+  </Components>
+</ApplicationPackage>

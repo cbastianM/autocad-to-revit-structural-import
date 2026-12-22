@@ -1,0 +1,2438 @@
+{
+  "schemaVersion": 1,
+  "source": "sample_structure_N1.dwg",
+  "units": "mm",
+  "entities": [
+    {
+      "handle": "149",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": 0,
+          "y": -1000
+        },
+        {
+          "x": 0,
+          "y": 9000
+        }
+      ]
+    },
+    {
+      "handle": "14A",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": -1000,
+          "y": 0
+        },
+        {
+          "x": 11000,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "handle": "14B",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": 0,
+        "y": -1350
+      },
+      "radius": 350
+    },
+    {
+      "handle": "14C",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": 0,
+        "y": -1350
+      },
+      "text": "A",
+      "height": 250
+    },
+    {
+      "handle": "14D",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": -1350,
+        "y": 0
+      },
+      "radius": 350
+    },
+    {
+      "handle": "14E",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": -1350,
+        "y": 0
+      },
+      "text": "1",
+      "height": 250
+    },
+    {
+      "handle": "14F",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": 5000,
+          "y": -1000
+        },
+        {
+          "x": 5000,
+          "y": 9000
+        }
+      ]
+    },
+    {
+      "handle": "150",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": -1000,
+          "y": 4000
+        },
+        {
+          "x": 11000,
+          "y": 4000
+        }
+      ]
+    },
+    {
+      "handle": "151",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": 5000,
+        "y": -1350
+      },
+      "radius": 350
+    },
+    {
+      "handle": "152",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": 5000,
+        "y": -1350
+      },
+      "text": "B",
+      "height": 250
+    },
+    {
+      "handle": "153",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": -1350,
+        "y": 4000
+      },
+      "radius": 350
+    },
+    {
+      "handle": "154",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": -1350,
+        "y": 4000
+      },
+      "text": "2",
+      "height": 250
+    },
+    {
+      "handle": "155",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": 10000,
+          "y": -1000
+        },
+        {
+          "x": 10000,
+          "y": 9000
+        }
+      ]
+    },
+    {
+      "handle": "156",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": -1000,
+          "y": 8000
+        },
+        {
+          "x": 11000,
+          "y": 8000
+        }
+      ]
+    },
+    {
+      "handle": "157",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": 10000,
+        "y": -1350
+      },
+      "radius": 350
+    },
+    {
+      "handle": "158",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": 10000,
+        "y": -1350
+      },
+      "text": "C",
+      "height": 250
+    },
+    {
+      "handle": "159",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": -1350,
+        "y": 8000
+      },
+      "radius": 350
+    },
+    {
+      "handle": "15A",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": -1350,
+        "y": 8000
+      },
+      "text": "3",
+      "height": 250
+    },
+    {
+      "handle": "15B",
+      "type": "polyline",
+      "layer": "S-SLAB",
+      "closed": true,
+      "points": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 10000,
+          "y": 0
+        },
+        {
+          "x": 10000,
+          "y": 8000
+        },
+        {
+          "x": 0,
+          "y": 8000
+        }
+      ]
+    },
+    {
+      "handle": "15C",
+      "type": "text",
+      "layer": "S-SLAB-TXT",
+      "position": {
+        "x": 2500,
+        "y": 2000
+      },
+      "text": "LOSA e=12",
+      "height": 250
+    },
+    {
+      "handle": "15D",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": -150,
+          "y": -250
+        },
+        {
+          "x": 150,
+          "y": -250
+        },
+        {
+          "x": 150,
+          "y": 250
+        },
+        {
+          "x": -150,
+          "y": 250
+        }
+      ]
+    },
+    {
+      "handle": "15E",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": -350,
+        "y": -450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "15F",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": -150,
+          "y": 3750
+        },
+        {
+          "x": 150,
+          "y": 3750
+        },
+        {
+          "x": 150,
+          "y": 4250
+        },
+        {
+          "x": -150,
+          "y": 4250
+        }
+      ]
+    },
+    {
+      "handle": "160",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": -350,
+        "y": 3550
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "161",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": -150,
+          "y": 7750
+        },
+        {
+          "x": 150,
+          "y": 7750
+        },
+        {
+          "x": 150,
+          "y": 8250
+        },
+        {
+          "x": -150,
+          "y": 8250
+        }
+      ]
+    },
+    {
+      "handle": "162",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": -350,
+        "y": 7550
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "163",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 4850,
+          "y": -250
+        },
+        {
+          "x": 5150,
+          "y": -250
+        },
+        {
+          "x": 5150,
+          "y": 250
+        },
+        {
+          "x": 4850,
+          "y": 250
+        }
+      ]
+    },
+    {
+      "handle": "164",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 4650,
+        "y": -450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "165",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 4850,
+          "y": 3750
+        },
+        {
+          "x": 5150,
+          "y": 3750
+        },
+        {
+          "x": 5150,
+          "y": 4250
+        },
+        {
+          "x": 4850,
+          "y": 4250
+        }
+      ]
+    },
+    {
+      "handle": "166",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 4650,
+        "y": 3550
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "167",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 4850,
+          "y": 7750
+        },
+        {
+          "x": 5150,
+          "y": 7750
+        },
+        {
+          "x": 5150,
+          "y": 8250
+        },
+        {
+          "x": 4850,
+          "y": 8250
+        }
+      ]
+    },
+    {
+      "handle": "168",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 4650,
+        "y": 7550
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "169",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 9850,
+          "y": -250
+        },
+        {
+          "x": 10150,
+          "y": -250
+        },
+        {
+          "x": 10150,
+          "y": 250
+        },
+        {
+          "x": 9850,
+          "y": 250
+        }
+      ]
+    },
+    {
+      "handle": "16A",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 9650,
+        "y": -450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "16B",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 9850,
+          "y": 3750
+        },
+        {
+          "x": 10150,
+          "y": 3750
+        },
+        {
+          "x": 10150,
+          "y": 4250
+        },
+        {
+          "x": 9850,
+          "y": 4250
+        }
+      ]
+    },
+    {
+      "handle": "16C",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 9650,
+        "y": 3550
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "16D",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 9850,
+          "y": 7750
+        },
+        {
+          "x": 10150,
+          "y": 7750
+        },
+        {
+          "x": 10150,
+          "y": 8250
+        },
+        {
+          "x": 9850,
+          "y": 8250
+        }
+      ]
+    },
+    {
+      "handle": "16E",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 9650,
+        "y": 7550
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "16F",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 150,
+          "y": -125
+        },
+        {
+          "x": 4850,
+          "y": -125
+        },
+        {
+          "x": 4850,
+          "y": 125
+        },
+        {
+          "x": 150,
+          "y": 125
+        }
+      ]
+    },
+    {
+      "handle": "170",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 2500,
+        "y": 300
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "171",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 5150,
+          "y": -125
+        },
+        {
+          "x": 9850,
+          "y": -125
+        },
+        {
+          "x": 9850,
+          "y": 125
+        },
+        {
+          "x": 5150,
+          "y": 125
+        }
+      ]
+    },
+    {
+      "handle": "172",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 7500,
+        "y": 300
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "173",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 150,
+          "y": 3875
+        },
+        {
+          "x": 4850,
+          "y": 3875
+        },
+        {
+          "x": 4850,
+          "y": 4125
+        },
+        {
+          "x": 150,
+          "y": 4125
+        }
+      ]
+    },
+    {
+      "handle": "174",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 2500,
+        "y": 4300
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "175",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 5150,
+          "y": 3875
+        },
+        {
+          "x": 9850,
+          "y": 3875
+        },
+        {
+          "x": 9850,
+          "y": 4125
+        },
+        {
+          "x": 5150,
+          "y": 4125
+        }
+      ]
+    },
+    {
+      "handle": "176",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 7500,
+        "y": 4300
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "177",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 150,
+          "y": 7875
+        },
+        {
+          "x": 4850,
+          "y": 7875
+        },
+        {
+          "x": 4850,
+          "y": 8125
+        },
+        {
+          "x": 150,
+          "y": 8125
+        }
+      ]
+    },
+    {
+      "handle": "178",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 2500,
+        "y": 8300
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "179",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 5150,
+          "y": 7875
+        },
+        {
+          "x": 9850,
+          "y": 7875
+        },
+        {
+          "x": 9850,
+          "y": 8125
+        },
+        {
+          "x": 5150,
+          "y": 8125
+        }
+      ]
+    },
+    {
+      "handle": "17A",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 7500,
+        "y": 8300
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "17B",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": -125,
+          "y": 250
+        },
+        {
+          "x": 125,
+          "y": 250
+        },
+        {
+          "x": 125,
+          "y": 3750
+        },
+        {
+          "x": -125,
+          "y": 3750
+        }
+      ]
+    },
+    {
+      "handle": "17C",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 300,
+        "y": 2000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "17D",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": -125,
+          "y": 4250
+        },
+        {
+          "x": 125,
+          "y": 4250
+        },
+        {
+          "x": 125,
+          "y": 7750
+        },
+        {
+          "x": -125,
+          "y": 7750
+        }
+      ]
+    },
+    {
+      "handle": "17E",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 300,
+        "y": 6000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "17F",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 4875,
+          "y": 250
+        },
+        {
+          "x": 5125,
+          "y": 250
+        },
+        {
+          "x": 5125,
+          "y": 3750
+        },
+        {
+          "x": 4875,
+          "y": 3750
+        }
+      ]
+    },
+    {
+      "handle": "180",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 5300,
+        "y": 2000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "181",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 4875,
+          "y": 4250
+        },
+        {
+          "x": 5125,
+          "y": 4250
+        },
+        {
+          "x": 5125,
+          "y": 7750
+        },
+        {
+          "x": 4875,
+          "y": 7750
+        }
+      ]
+    },
+    {
+      "handle": "182",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 5300,
+        "y": 6000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "183",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 9875,
+          "y": 250
+        },
+        {
+          "x": 10125,
+          "y": 250
+        },
+        {
+          "x": 10125,
+          "y": 3750
+        },
+        {
+          "x": 9875,
+          "y": 3750
+        }
+      ]
+    },
+    {
+      "handle": "184",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 10300,
+        "y": 2000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "185",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 9875,
+          "y": 4250
+        },
+        {
+          "x": 10125,
+          "y": 4250
+        },
+        {
+          "x": 10125,
+          "y": 7750
+        },
+        {
+          "x": 9875,
+          "y": 7750
+        }
+      ]
+    },
+    {
+      "handle": "186",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 10300,
+        "y": 6000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "187",
+      "type": "text",
+      "layer": "S-LEVL-TXT",
+      "position": {
+        "x": 11500,
+        "y": 4000
+      },
+      "text": "N.P.T. \u002B3.00",
+      "height": 250
+    },
+    {
+      "handle": "188",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": -150,
+          "y": -14250
+        },
+        {
+          "x": 150,
+          "y": -14250
+        },
+        {
+          "x": 150,
+          "y": -13750
+        },
+        {
+          "x": -150,
+          "y": -13750
+        }
+      ]
+    },
+    {
+      "handle": "189",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": -350,
+        "y": -14450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "18A",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": -150,
+          "y": -10250
+        },
+        {
+          "x": 150,
+          "y": -10250
+        },
+        {
+          "x": 150,
+          "y": -9750
+        },
+        {
+          "x": -150,
+          "y": -9750
+        }
+      ]
+    },
+    {
+      "handle": "18B",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": -350,
+        "y": -10450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "18C",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": -150,
+          "y": -6250
+        },
+        {
+          "x": 150,
+          "y": -6250
+        },
+        {
+          "x": 150,
+          "y": -5750
+        },
+        {
+          "x": -150,
+          "y": -5750
+        }
+      ]
+    },
+    {
+      "handle": "18D",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": -350,
+        "y": -6450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "18E",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 4850,
+          "y": -14250
+        },
+        {
+          "x": 5150,
+          "y": -14250
+        },
+        {
+          "x": 5150,
+          "y": -13750
+        },
+        {
+          "x": 4850,
+          "y": -13750
+        }
+      ]
+    },
+    {
+      "handle": "18F",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 4650,
+        "y": -14450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "190",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 4850,
+          "y": -10250
+        },
+        {
+          "x": 5150,
+          "y": -10250
+        },
+        {
+          "x": 5150,
+          "y": -9750
+        },
+        {
+          "x": 4850,
+          "y": -9750
+        }
+      ]
+    },
+    {
+      "handle": "191",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 4650,
+        "y": -10450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "192",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 4850,
+          "y": -6250
+        },
+        {
+          "x": 5150,
+          "y": -6250
+        },
+        {
+          "x": 5150,
+          "y": -5750
+        },
+        {
+          "x": 4850,
+          "y": -5750
+        }
+      ]
+    },
+    {
+      "handle": "193",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 4650,
+        "y": -6450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "194",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 9850,
+          "y": -14250
+        },
+        {
+          "x": 10150,
+          "y": -14250
+        },
+        {
+          "x": 10150,
+          "y": -13750
+        },
+        {
+          "x": 9850,
+          "y": -13750
+        }
+      ]
+    },
+    {
+      "handle": "195",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 9650,
+        "y": -14450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "196",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 9850,
+          "y": -10250
+        },
+        {
+          "x": 10150,
+          "y": -10250
+        },
+        {
+          "x": 10150,
+          "y": -9750
+        },
+        {
+          "x": 9850,
+          "y": -9750
+        }
+      ]
+    },
+    {
+      "handle": "197",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 9650,
+        "y": -10450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "198",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 9850,
+          "y": -6250
+        },
+        {
+          "x": 10150,
+          "y": -6250
+        },
+        {
+          "x": 10150,
+          "y": -5750
+        },
+        {
+          "x": 9850,
+          "y": -5750
+        }
+      ]
+    },
+    {
+      "handle": "199",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 9650,
+        "y": -6450
+      },
+      "text": "C1 30X50",
+      "height": 200
+    },
+    {
+      "handle": "19A",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 150,
+          "y": -14125
+        },
+        {
+          "x": 4850,
+          "y": -14125
+        },
+        {
+          "x": 4850,
+          "y": -13875
+        },
+        {
+          "x": 150,
+          "y": -13875
+        }
+      ]
+    },
+    {
+      "handle": "19B",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 2500,
+        "y": -13700
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "19C",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 5150,
+          "y": -14125
+        },
+        {
+          "x": 9850,
+          "y": -14125
+        },
+        {
+          "x": 9850,
+          "y": -13875
+        },
+        {
+          "x": 5150,
+          "y": -13875
+        }
+      ]
+    },
+    {
+      "handle": "19D",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 7500,
+        "y": -13700
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "19E",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 150,
+          "y": -10125
+        },
+        {
+          "x": 4850,
+          "y": -10125
+        },
+        {
+          "x": 4850,
+          "y": -9875
+        },
+        {
+          "x": 150,
+          "y": -9875
+        }
+      ]
+    },
+    {
+      "handle": "19F",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 2500,
+        "y": -9700
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1A0",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 5150,
+          "y": -10125
+        },
+        {
+          "x": 9850,
+          "y": -10125
+        },
+        {
+          "x": 9850,
+          "y": -9875
+        },
+        {
+          "x": 5150,
+          "y": -9875
+        }
+      ]
+    },
+    {
+      "handle": "1A1",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 7500,
+        "y": -9700
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1A2",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 150,
+          "y": -6125
+        },
+        {
+          "x": 4850,
+          "y": -6125
+        },
+        {
+          "x": 4850,
+          "y": -5875
+        },
+        {
+          "x": 150,
+          "y": -5875
+        }
+      ]
+    },
+    {
+      "handle": "1A3",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 2500,
+        "y": -5700
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1A4",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 5150,
+          "y": -6125
+        },
+        {
+          "x": 9850,
+          "y": -6125
+        },
+        {
+          "x": 9850,
+          "y": -5875
+        },
+        {
+          "x": 5150,
+          "y": -5875
+        }
+      ]
+    },
+    {
+      "handle": "1A5",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 7500,
+        "y": -5700
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1A6",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": -125,
+          "y": -13750
+        },
+        {
+          "x": 125,
+          "y": -13750
+        },
+        {
+          "x": 125,
+          "y": -10250
+        },
+        {
+          "x": -125,
+          "y": -10250
+        }
+      ]
+    },
+    {
+      "handle": "1A7",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 300,
+        "y": -12000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1A8",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": -125,
+          "y": -9750
+        },
+        {
+          "x": 125,
+          "y": -9750
+        },
+        {
+          "x": 125,
+          "y": -6250
+        },
+        {
+          "x": -125,
+          "y": -6250
+        }
+      ]
+    },
+    {
+      "handle": "1A9",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 300,
+        "y": -8000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1AA",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 4875,
+          "y": -13750
+        },
+        {
+          "x": 5125,
+          "y": -13750
+        },
+        {
+          "x": 5125,
+          "y": -10250
+        },
+        {
+          "x": 4875,
+          "y": -10250
+        }
+      ]
+    },
+    {
+      "handle": "1AB",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 5300,
+        "y": -12000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1AC",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 4875,
+          "y": -9750
+        },
+        {
+          "x": 5125,
+          "y": -9750
+        },
+        {
+          "x": 5125,
+          "y": -6250
+        },
+        {
+          "x": 4875,
+          "y": -6250
+        }
+      ]
+    },
+    {
+      "handle": "1AD",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 5300,
+        "y": -8000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1AE",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 9875,
+          "y": -13750
+        },
+        {
+          "x": 10125,
+          "y": -13750
+        },
+        {
+          "x": 10125,
+          "y": -10250
+        },
+        {
+          "x": 9875,
+          "y": -10250
+        }
+      ]
+    },
+    {
+      "handle": "1AF",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 10300,
+        "y": -12000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1B0",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 9875,
+          "y": -9750
+        },
+        {
+          "x": 10125,
+          "y": -9750
+        },
+        {
+          "x": 10125,
+          "y": -6250
+        },
+        {
+          "x": 9875,
+          "y": -6250
+        }
+      ]
+    },
+    {
+      "handle": "1B1",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 10300,
+        "y": -8000
+      },
+      "text": "V2 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1B2",
+      "type": "polyline",
+      "layer": "S-SLAB",
+      "closed": true,
+      "points": [
+        {
+          "x": 0,
+          "y": -14000
+        },
+        {
+          "x": 10000,
+          "y": -14000
+        },
+        {
+          "x": 10000,
+          "y": -6000
+        },
+        {
+          "x": 0,
+          "y": -6000
+        }
+      ]
+    },
+    {
+      "handle": "1B3",
+      "type": "text",
+      "layer": "S-SLAB-TXT",
+      "position": {
+        "x": 2500,
+        "y": -12000
+      },
+      "text": "LOSA e=12",
+      "height": 250
+    },
+    {
+      "handle": "1B4",
+      "type": "text",
+      "layer": "S-LEVL-TXT",
+      "position": {
+        "x": 11500,
+        "y": -10000
+      },
+      "text": "N.P.T. \u002B6.00",
+      "height": 250
+    },
+    {
+      "handle": "1B5",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": 0,
+          "y": -15000
+        },
+        {
+          "x": 0,
+          "y": -5000
+        }
+      ]
+    },
+    {
+      "handle": "1B6",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": -1000,
+          "y": -14000
+        },
+        {
+          "x": 11000,
+          "y": -14000
+        }
+      ]
+    },
+    {
+      "handle": "1B7",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": 0,
+        "y": -15350
+      },
+      "radius": 350
+    },
+    {
+      "handle": "1B8",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": 0,
+        "y": -15350
+      },
+      "text": "A",
+      "height": 250
+    },
+    {
+      "handle": "1B9",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": -1350,
+        "y": -14000
+      },
+      "radius": 350
+    },
+    {
+      "handle": "1BA",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": -1350,
+        "y": -14000
+      },
+      "text": "1",
+      "height": 250
+    },
+    {
+      "handle": "1BB",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": 5000,
+          "y": -15000
+        },
+        {
+          "x": 5000,
+          "y": -5000
+        }
+      ]
+    },
+    {
+      "handle": "1BC",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": -1000,
+          "y": -10000
+        },
+        {
+          "x": 11000,
+          "y": -10000
+        }
+      ]
+    },
+    {
+      "handle": "1BD",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": 5000,
+        "y": -15350
+      },
+      "radius": 350
+    },
+    {
+      "handle": "1BE",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": 5000,
+        "y": -15350
+      },
+      "text": "B",
+      "height": 250
+    },
+    {
+      "handle": "1BF",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": -1350,
+        "y": -10000
+      },
+      "radius": 350
+    },
+    {
+      "handle": "1C0",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": -1350,
+        "y": -10000
+      },
+      "text": "2",
+      "height": 250
+    },
+    {
+      "handle": "1C1",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": 10000,
+          "y": -15000
+        },
+        {
+          "x": 10000,
+          "y": -5000
+        }
+      ]
+    },
+    {
+      "handle": "1C2",
+      "type": "line",
+      "layer": "S-GRID",
+      "points": [
+        {
+          "x": -1000,
+          "y": -6000
+        },
+        {
+          "x": 11000,
+          "y": -6000
+        }
+      ]
+    },
+    {
+      "handle": "1C3",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": 10000,
+        "y": -15350
+      },
+      "radius": 350
+    },
+    {
+      "handle": "1C4",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": 10000,
+        "y": -15350
+      },
+      "text": "C",
+      "height": 250
+    },
+    {
+      "handle": "1C5",
+      "type": "circle",
+      "layer": "S-GRID",
+      "position": {
+        "x": -1350,
+        "y": -6000
+      },
+      "radius": 350
+    },
+    {
+      "handle": "1C6",
+      "type": "text",
+      "layer": "S-GRID-TXT",
+      "position": {
+        "x": -1350,
+        "y": -6000
+      },
+      "text": "3",
+      "height": 250
+    },
+    {
+      "handle": "1C7",
+      "type": "line",
+      "layer": "S-LEVL",
+      "points": [
+        {
+          "x": 19000,
+          "y": 0
+        },
+        {
+          "x": 31000,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "handle": "1C8",
+      "type": "line",
+      "layer": "S-LEVL",
+      "points": [
+        {
+          "x": 19000,
+          "y": 3000
+        },
+        {
+          "x": 31000,
+          "y": 3000
+        }
+      ]
+    },
+    {
+      "handle": "1C9",
+      "type": "line",
+      "layer": "S-LEVL",
+      "points": [
+        {
+          "x": 19000,
+          "y": 6000
+        },
+        {
+          "x": 31000,
+          "y": 6000
+        }
+      ]
+    },
+    {
+      "handle": "1CA",
+      "type": "text",
+      "layer": "S-LEVL-TXT",
+      "position": {
+        "x": 18000,
+        "y": 250
+      },
+      "text": "N.P.T. \u002B0.00",
+      "height": 250
+    },
+    {
+      "handle": "1CB",
+      "type": "text",
+      "layer": "S-LEVL-TXT",
+      "position": {
+        "x": 18000,
+        "y": 3250
+      },
+      "text": "N.P.T. \u002B3.00",
+      "height": 250
+    },
+    {
+      "handle": "1CC",
+      "type": "text",
+      "layer": "S-LEVL-TXT",
+      "position": {
+        "x": 18000,
+        "y": 6250
+      },
+      "text": "N.P.T. \u002B6.00",
+      "height": 250
+    },
+    {
+      "handle": "1CD",
+      "type": "text",
+      "layer": "S-LEVL-TXT",
+      "position": {
+        "x": 25000,
+        "y": -900
+      },
+      "text": "ALZADO EJE 1",
+      "height": 300
+    },
+    {
+      "handle": "1CE",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 19850,
+          "y": 0
+        },
+        {
+          "x": 20150,
+          "y": 0
+        },
+        {
+          "x": 20150,
+          "y": 6000
+        },
+        {
+          "x": 19850,
+          "y": 6000
+        }
+      ]
+    },
+    {
+      "handle": "1CF",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 20450,
+        "y": 1500
+      },
+      "text": "H=3.00",
+      "height": 200
+    },
+    {
+      "handle": "1D0",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 20450,
+        "y": 4500
+      },
+      "text": "H=3.00",
+      "height": 200
+    },
+    {
+      "handle": "1D1",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 24850,
+          "y": 0
+        },
+        {
+          "x": 25150,
+          "y": 0
+        },
+        {
+          "x": 25150,
+          "y": 6000
+        },
+        {
+          "x": 24850,
+          "y": 6000
+        }
+      ]
+    },
+    {
+      "handle": "1D2",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 25450,
+        "y": 1500
+      },
+      "text": "H=3.00",
+      "height": 200
+    },
+    {
+      "handle": "1D3",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 25450,
+        "y": 4500
+      },
+      "text": "H=3.00",
+      "height": 200
+    },
+    {
+      "handle": "1D4",
+      "type": "polyline",
+      "layer": "S-COL",
+      "closed": true,
+      "points": [
+        {
+          "x": 29850,
+          "y": 0
+        },
+        {
+          "x": 30150,
+          "y": 0
+        },
+        {
+          "x": 30150,
+          "y": 6000
+        },
+        {
+          "x": 29850,
+          "y": 6000
+        }
+      ]
+    },
+    {
+      "handle": "1D5",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 30450,
+        "y": 1500
+      },
+      "text": "H=3.00",
+      "height": 200
+    },
+    {
+      "handle": "1D6",
+      "type": "text",
+      "layer": "S-COL-TXT",
+      "position": {
+        "x": 30450,
+        "y": 4500
+      },
+      "text": "H=3.00",
+      "height": 200
+    },
+    {
+      "handle": "1D7",
+      "type": "polyline",
+      "layer": "S-SLAB",
+      "closed": true,
+      "points": [
+        {
+          "x": 20000,
+          "y": 2880
+        },
+        {
+          "x": 30000,
+          "y": 2880
+        },
+        {
+          "x": 30000,
+          "y": 3000
+        },
+        {
+          "x": 20000,
+          "y": 3000
+        }
+      ]
+    },
+    {
+      "handle": "1D8",
+      "type": "text",
+      "layer": "S-SLAB-TXT",
+      "position": {
+        "x": 25000,
+        "y": 3150
+      },
+      "text": "LOSA e=12",
+      "height": 200
+    },
+    {
+      "handle": "1D9",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 20150,
+          "y": 2380
+        },
+        {
+          "x": 24850,
+          "y": 2380
+        },
+        {
+          "x": 24850,
+          "y": 2880
+        },
+        {
+          "x": 20150,
+          "y": 2880
+        }
+      ]
+    },
+    {
+      "handle": "1DA",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 22500,
+        "y": 2200
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1DB",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 25150,
+          "y": 2380
+        },
+        {
+          "x": 29850,
+          "y": 2380
+        },
+        {
+          "x": 29850,
+          "y": 2880
+        },
+        {
+          "x": 25150,
+          "y": 2880
+        }
+      ]
+    },
+    {
+      "handle": "1DC",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 27500,
+        "y": 2200
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1DD",
+      "type": "polyline",
+      "layer": "S-SLAB",
+      "closed": true,
+      "points": [
+        {
+          "x": 20000,
+          "y": 5880
+        },
+        {
+          "x": 30000,
+          "y": 5880
+        },
+        {
+          "x": 30000,
+          "y": 6000
+        },
+        {
+          "x": 20000,
+          "y": 6000
+        }
+      ]
+    },
+    {
+      "handle": "1DE",
+      "type": "text",
+      "layer": "S-SLAB-TXT",
+      "position": {
+        "x": 25000,
+        "y": 6150
+      },
+      "text": "LOSA e=12",
+      "height": 200
+    },
+    {
+      "handle": "1DF",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 20150,
+          "y": 5380
+        },
+        {
+          "x": 24850,
+          "y": 5380
+        },
+        {
+          "x": 24850,
+          "y": 5880
+        },
+        {
+          "x": 20150,
+          "y": 5880
+        }
+      ]
+    },
+    {
+      "handle": "1E0",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 22500,
+        "y": 5200
+      },
+      "text": "V1 25X50",
+      "height": 200
+    },
+    {
+      "handle": "1E1",
+      "type": "polyline",
+      "layer": "S-BEAM",
+      "closed": true,
+      "points": [
+        {
+          "x": 25150,
+          "y": 5380
+        },
+        {
+          "x": 29850,
+          "y": 5380
+        },
+        {
+          "x": 29850,
+          "y": 5880
+        },
+        {
+          "x": 25150,
+          "y": 5880
+        }
+      ]
+    },
+    {
+      "handle": "1E2",
+      "type": "text",
+      "layer": "S-BEAM-TXT",
+      "position": {
+        "x": 27500,
+        "y": 5200
+      },
+      "text": "V1 25X50",
+      "height": 200
+    }
+  ]
+}
